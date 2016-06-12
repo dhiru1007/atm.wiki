@@ -1,0 +1,10 @@
+ATM Interface
+=============
+
+I had created this interface to connect any Core Banking System in following steps:
+
+1. Create the stored procedures for banking transactions in the database.
+
+2. Configure these procedures in a XML file in the interface.
+
+3. Connect the interface to Database server.
